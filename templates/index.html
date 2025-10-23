@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load static %}
+<div class="sub">
+    <div class="subSection">
+        <h1 class="logoArea"><span class="logo">서울성동경찰서</span></h1>
+        <div class="subSection01">
+            <h2 class="subTitle1">
+                <picture>
+                    <source srcset="{% static '/images/s-title-m.png'%}" media="(max-width:1000px)" >
+                    <img src="{% static '/images/s-title.png'%}" alt="지역공동체 치안활성화 주민설문조사" >
+                </picture>
+            </h2>
+                
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+    <div class="subTitle1">
+        <source srcset="{% static '/images/main-vs-m.jpg'%}" media="(max-width:1000px)" >
+        <img src="{% static '/images/main-vs.jpg'%}" alt="경찰포돌이" >
+    </div>
+    </div>    
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+        <div class="btmBtn">
+            <a href="{% url 'survey:survey_info' %}" class="btnTy1">설문참여하기</a>
+        </div>
+    </div>
+     
+        
+
+{% endblock %}
